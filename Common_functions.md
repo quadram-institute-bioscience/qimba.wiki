@@ -35,6 +35,8 @@ Key features:
 
 ### Sample Management
 
+:warning: Mapping and SampleSheet must be merged
+
 #### Mapping Class
 `qimba.core.Mapping` handles sample metadata:
 
