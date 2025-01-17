@@ -1,3 +1,3 @@
 Welcome to the qimba wiki!
 
-* [Commond functions](Common functions)
+* [Commond functions](Common_functions)
