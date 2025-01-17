@@ -66,3 +66,20 @@ The `parse_fasta` utility (`qimba.utils`) provides a memory-efficient FASTA pars
 for seq_id, comments, sequence in parse_fasta("input.fasta"):
     # Process each sequence
 ```
+
+
+## Utility Functions
+
+### Temporary Directory Management
+`make_temp_dir` creates managed temporary directories:
+
+```python
+temp_dir = make_temp_dir(parent_dir='/tmp', prefix='qimba_')
+```
+
+### Log Analysis
+`extract_from_log` parses log files using regex patterns:
+
+```python
+results = extract_from_log("logfile.txt", r"Pattern with (\d+) (groups)")
+```
