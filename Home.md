@@ -1,3 +1,4 @@
 Welcome to the qimba wiki!
 
-* [Commond functions](Common_functions)
+* [Common functions](Common_functions)
+  * [CLI](CLI_concepts)
